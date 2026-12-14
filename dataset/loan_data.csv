@@ -1,0 +1,9 @@
+Loan_ID,Age,Annual_Income,Loan_Amount,Credit_Score,Employment_Type,Debt_to_Income_Ratio,Loan_Status
+LN001,25,45000,200000,720,Salaried,0.25,Approved
+LN002,30,35000,300000,580,Self-employed,0.55,Rejected
+LN003,28,60000,250000,750,Salaried,0.20,Approved
+LN004,40,25000,400000,520,Self-employed,0.65,Rejected
+LN005,35,80000,350000,780,Salaried,0.30,Approved
+LN006,45,50000,600000,610,Salaried,0.50,Rejected
+LN007,26,55000,180000,700,Salaried,0.22,Approved
+LN008,32,30000,250000,550,Self-employed,0.60,Rejected
